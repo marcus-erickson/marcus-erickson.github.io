@@ -1,6 +1,6 @@
 # AI Builds
 
-A one-page index of my public Claude skills and Chrome extensions. Each card links to the project's page, its download where there is one, and its repository.
+A one-page index of my public desktop apps, Claude skills and Chrome extensions. Each card links to the repository and any available project page or download.
 
 ## Add a project
 
