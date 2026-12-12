@@ -4,18 +4,6 @@
   "disclaimer": "Provided \"AS IS\" with no warranties or guarantees of any kind. Free to clone, use, modify, and experiment with. Use at your own risk. No responsibility is assumed for bugs, data loss, security issues, or damages resulting from its use. Not guaranteed to be production-ready or supported.",
   "groups": [
     {
-      "name": "Desktop apps",
-      "items": [
-        {
-          "name": "Jira Quick Capture",
-          "repo": "JiraCapture",
-          "description": "File a bug or feature request from the Windows tray. Capture part of your screen, mark it up with arrows or text, and send it to Jira Cloud with your notes.",
-          "tags": ["Windows x64", "Jira Cloud"],
-          "download": "https://github.com/marcus-erickson/JiraCapture/releases/download/v0.2.0/JiraQuickCapture-0.2.0-windows-x64.zip"
-        }
-      ]
-    },
-    {
       "name": "Construction skills",
       "items": [
         {
@@ -49,6 +37,18 @@
             "BIM"
           ],
           "page": "https://marcus-erickson.github.io/BimViewerSkill/"
+        }
+      ]
+    },
+    {
+      "name": "Desktop apps",
+      "items": [
+        {
+          "name": "Jira Quick Capture",
+          "repo": "JiraCapture",
+          "description": "File a bug or feature request from the Windows tray. Capture part of your screen, mark it up with arrows or text, and send it to Jira Cloud with your notes.",
+          "tags": ["Windows x64", "Jira Cloud"],
+          "download": "https://github.com/marcus-erickson/JiraCapture/releases/download/v0.2.0/JiraQuickCapture-0.2.0-windows-x64.zip"
         }
       ]
     },
