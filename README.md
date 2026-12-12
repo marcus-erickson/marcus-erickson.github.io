@@ -2,6 +2,12 @@
 
 A one-page index of my public desktop apps, Claude skills and Chrome extensions. Each card links to the repository and any available project page or download.
 
+## Jira Quick Capture
+
+[Project page](https://marcus-erickson.github.io/JiraCapture/) · [Windows preview](https://github.com/marcus-erickson/JiraCapture/releases/tag/v0.2.0) · [Windows build](https://github.com/marcus-erickson/JiraCapture#build-on-windows) · [Experimental Mac build and installation](https://github.com/marcus-erickson/JiraCapture#build-and-install-on-mac)
+
+The download is a Windows ZIP. Keep the card’s download URL and version description in sync with published releases. Video capture with optional narration is in development.
+
 ## Add a project
 
 1. Open `projects.json` and add an entry to a group, or add a new group.
