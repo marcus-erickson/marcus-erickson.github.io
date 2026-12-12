@@ -48,6 +48,7 @@
           "repo": "JiraCapture",
           "description": "File a bug or feature request from the Windows tray. Capture part of your screen, mark it up with arrows or text, and send it to Jira Cloud with your notes.",
           "tags": ["Windows x64", "Jira Cloud"],
+          "page": "https://marcus-erickson.github.io/JiraCapture/",
           "download": "https://github.com/marcus-erickson/JiraCapture/releases/download/v0.2.0/JiraQuickCapture-0.2.0-windows-x64.zip"
         }
       ]
